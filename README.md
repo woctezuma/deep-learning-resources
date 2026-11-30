@@ -3,9 +3,10 @@
 1.   [Books](https://github.com/woctezuma/deep-learning-resources#books)
 2.   [Courses](https://github.com/woctezuma/deep-learning-resources#courses)
 3.   [Videos](https://github.com/woctezuma/deep-learning-resources#videos)
-4.   [External resources](https://github.com/woctezuma/deep-learning-resources#external-resources)
-5.   [Blogs](https://github.com/woctezuma/deep-learning-resources#blogs)
-5.   [Appendix: Python](https://github.com/woctezuma/deep-learning-resources#python)
+4.   [Papers](https://github.com/woctezuma/deep-learning-resources#papers)
+5.   [External resources](https://github.com/woctezuma/deep-learning-resources#external-resources)
+6.   [Blogs](https://github.com/woctezuma/deep-learning-resources#blogs)
+7.   [Appendix: Python](https://github.com/woctezuma/deep-learning-resources#python)
 
 ## Books
 
@@ -147,6 +148,10 @@ Hosted by France Université Numérique (FUN).
 
 >  The Numerical Tours of Data Sciences, by Gabriel Peyré, gather Python experiments to explore modern mathematical data sciences. They cover data sciences in a broad sense, including imaging, machine learning, computer vision and computer graphics. It showcases application of numerical and mathematical methods such as convex optimization, PDEs, optimal transport, inverse problems, sparsity, etc. The tours are complemented by slides of courses detailing the theory and the algorithms.
 
+-   [Hugging Face: LLM Course][hf-llm-course]
+
+> A free course on large language models and NLP with the Hugging Face ecosystem: Transformers, Datasets, Tokenizers, Accelerate, and the Hugging Face Hub.
+
 ## Videos
 
 -   [Data Flowr 🌻 on Youtube][data-flowr-videos]
@@ -158,7 +163,7 @@ Hosted by France Université Numérique (FUN).
 > Computer Vision has become ubiquitous in our society, with applications in search, image understanding, apps, mapping, medicine, drones, and self-driving cars. Core to many of these applications are visual recognition tasks such as image classification, localization and detection. Recent developments in neural network (aka “deep learning”) approaches have greatly advanced the performance of these state-of-the-art visual recognition systems. This lecture collection is a deep dive into details of the deep learning architectures with a focus on learning end-to-end models for these tasks, particularly image classification. From this lecture collection, students will learn to implement, train and debug their own neural networks and gain a detailed understanding of cutting-edge research in computer vision. 
 Instructors: 
 Fei-Fei Li: http://vision.stanford.edu/feifeili/ 
-Justin Johnson: http://cs.stanford.edu/people/jcjohns/ 
+Justin Johnson: https://eecs.engin.umich.edu/people/johnson-justin/ 
 Serena Yeung: http://ai.stanford.edu/~syyeung/
 
 -   [MIT 6.S191: Introduction to Deep Learning. MIT, 2020][s191-video]
@@ -168,11 +173,11 @@ Serena Yeung: http://ai.stanford.edu/~syyeung/
 -   [Introduction to reinforcement learning. University College London, 2018][ucl-rl-intro-video]
 
 > Watch the lectures from DeepMind research lead David Silver's course on reinforcement learning, taught at University College London.
-Access slides, assignments, exams, and more info about the course at: http://www0.cs.ucl.ac.uk/staff/d.silver/web/Teaching.html
+Access slides, assignments, exams, and more info about the course at: https://davidstarsilver.wordpress.com/teaching/
 To learn more about DeepMind's ongoing research with reinforcement learning, visit our blog: https://deepmind.com/blog/deep-reinforcement-learning/
 For a powerful illustration of reinforcement learning in action, watch the AlphaGo documentary: https://www.alphagomovie.com/
 
--   [Advanced Deep Learning & Reinforcement Learning. University College London, 2018][ucl-rl-advanced-video]
+-   [Advanced Deep Learning & Reinforcement Learning. University College London, 2018][ucl-rl-advanced-video] ([deep learning stream][ucl-dl-2018-video])
 
 > This course, taught originally at UCL and recorded for online access, has two interleaved parts that converge towards the end of the course. One part is on machine learning with deep neural networks, the other part is about prediction and control using reinforcement learning. The two strands come together when we discuss deep reinforcement learning, where deep neural networks are trained as function approximators in a reinforcement learning setting.
 The deep learning stream of the course will cover a short introduction to neural networks and supervised learning with TensorFlow, followed by lectures on convolutional neural networks, recurrent neural networks, end-to-end and energy-based learning, optimization methods, unsupervised learning as well as attention and memory. Possible applications areas to be discussed include object recognition and natural language processing.
@@ -185,6 +190,40 @@ The reinforcement learning stream will cover Markov decision processes, planning
 -   [[slides][goodfellow-nips-2016-slides]] [Ian Goodfellow. Generative Adversarial Networks. Neural Information Processing Systems (NIPS), 2016][goodfellow-nips-2016-video]
 
 > Generative adversarial networks (GANs) are a recently introduced class of generative models, designed to produce realistic samples. This tutorial is intended to be accessible to an audience who has no experience with GANs, and should prepare the audience to make original research contributions applying GANs or improving the core GAN algorithms. GANs are universal approximators of probability distributions. Such models generally have an intractable log-likelihood gradient, and require approximations such as Markov chain Monte Carlo or variational lower bounds to make learning feasible. GANs avoid using either of these classes of approximations. The learning process consists of a game between two adversaries: a generator network that attempts to produce realistic samples, and a discriminator network that attempts to identify whether samples originated from the training data or from the generative model. At the Nash equilibrium of this game, the generator network reproduces the data distribution exactly, and the discriminator network cannot distinguish samples from the model from training data. Both networks can be trained using stochastic gradient descent with exact gradients computed by maximum likelihood.
+
+-   [Andrej Karpathy. Neural Networks: Zero to Hero][karpathy-z2h-video]
+
+> A YouTube playlist that builds neural networks from scratch in code, spelled out step by step: micrograd, makemore, and GPT.
+
+## Papers
+
+-   [Mnih et al. Playing Atari with Deep Reinforcement Learning. 2013][paper-dqn]
+
+> The first deep learning model to learn control policies directly from raw pixels, with a convolutional Q-network applied to seven Atari 2600 games.
+
+-   [Goodfellow et al. Generative Adversarial Networks. 2014][paper-gan]
+
+> A framework for estimating generative models via an adversarial process, in which a generator and a discriminator are trained simultaneously in a minimax two-player game.
+
+-   [He et al. Deep Residual Learning for Image Recognition. 2015][paper-resnet]
+
+> A residual learning framework with skip connections that eases the training of networks substantially deeper than those used previously, winning the ILSVRC 2015 classification task.
+
+-   [Vaswani et al. Attention Is All You Need. 2017][paper-transformer]
+
+> The Transformer, a sequence transduction architecture based solely on attention mechanisms, dispensing with recurrence and convolutions entirely.
+
+-   [Devlin et al. BERT: Pre-training of Deep Bidirectional Transformers for Language Understanding. 2018][paper-bert]
+
+> A language representation model that pre-trains deep bidirectional representations from unlabeled text, reaching state-of-the-art results on eleven NLP tasks after fine-tuning.
+
+-   [Dosovitskiy et al. An Image is Worth 16x16 Words: Transformers for Image Recognition at Scale. 2020][paper-vit]
+
+> The Vision Transformer (ViT), applying a pure transformer directly to sequences of image patches for image classification.
+
+-   [Ho, Jain, Abbeel. Denoising Diffusion Probabilistic Models. 2020][paper-ddpm]
+
+> High-quality image synthesis with diffusion probabilistic models, latent variable models inspired by considerations from nonequilibrium thermodynamics.
 
 ## External resources
 
@@ -238,7 +277,7 @@ The reinforcement learning stream will cover Markov decision processes, planning
 [bach-book-html]: <https://francisbach.com/my-book-is-out/>
 [fleuret-book-pdf]: <https://fleuret.org/public/lbdl.pdf>
 [fleuret-book-html]: <https://fleuret.org/francois/lbdl.html>
-[tianhua-chen-pdf]: <https://arxiv.org/pdf/2605.29713>
+[tianhua-chen-pdf]: <https://arxiv.org/pdf/2605.29713.pdf>
 [tianhua-chen-html]: <https://arxiv.org/abs/2605.29713>
 [isola-book-html]: <https://visionbook.mit.edu/>
 [dl-interviews-pdf]: <https://arxiv.org/abs/2201.00650>
@@ -259,7 +298,7 @@ The reinforcement learning stream will cover Markov decision processes, planning
 [udl-book]: <https://udlbook.github.io/udlbook/>
 [udl-book-pdf]: <https://github.com/udlbook/udlbook/releases/download/v.4.0.4/UnderstandingDeepLearning_08_28_24_C.pdf>
 
-[data-flowr-x-ens]: <https://www.dataflowr.com/>
+[data-flowr-x-ens]: <https://dataflowr.github.io/website/>
 [m2dsupsdlclass]: <https://m2dsupsdlclass.github.io/lectures-labs/>
 [m2dsupsdlclass-pytorch]: <https://github.com/ogrisel/dlclass-pytorch>
 [scikit-learn-web-mooc]: <https://inria.github.io/scikit-learn-mooc/>
@@ -280,16 +319,27 @@ The reinforcement learning stream will cover Markov decision processes, planning
 [cs224n-course]: <http://web.stanford.edu/class/cs224n/>
 [cs228-course]: <https://ermongroup.github.io/cs228-notes/>
 [peyre-course]: <http://www.numerical-tours.com/python/>
+[hf-llm-course]: <https://huggingface.co/learn/llm-course>
 
 [data-flowr-videos]: <https://www.youtube.com/channel/UCooNXm7hUIKnFn4oLvYXotQ/videos>
 [cs231n-video]: <https://www.youtube.com/playlist?list=PL3FW7Lu3i5JvHM8ljYj-zLfQRF3EO8sYv>
 [s191-video]: <https://www.youtube.com/watch?v=njKP3FqW3Sk&list=PLtBw6njQRU-rwp5__7C0oIVt26ZgjG9NI&index=1>
 [ucl-rl-intro-video]: <https://www.youtube.com/playlist?list=PLqYmG7hTraZDM-OYHWgPebj2MfCFzFObQ>
-[ucl-rl-advanced-video]: <https://www.youtube.com/playlist?list=PLqYmG7hTraZDNJre23vqCGIVpfZ_K2RZs>
-[goodfellow-acml-2018-slides]: <http://www.iangoodfellow.com/slides/2018-07-24.pdf>
+[ucl-rl-advanced-video]: <https://www.youtube.com/playlist?list=PLqYmG7hTraZBKeNJ-JE_eyJHZ7XgBoAyb>
+[ucl-dl-2018-video]: <https://www.youtube.com/playlist?list=PLqYmG7hTraZCkftCvihsG2eCTH2OyGScc>
+[goodfellow-acml-2018-slides]: <https://www.iangoodfellow.com/slides/2018-07-24.pdf>
 [goodfellow-acml-2018-video]: <https://www.youtube.com/watch?v=3-qazNQS2JU>
-[goodfellow-nips-2016-slides]: <http://www.iangoodfellow.com/slides/2016-12-04-NIPS.pdf>
+[goodfellow-nips-2016-slides]: <https://www.iangoodfellow.com/slides/2016-12-04-NIPS.pdf>
 [goodfellow-nips-2016-video]: <https://www.youtube.com/watch?v=HGYYEUSm-0Q>
+[karpathy-z2h-video]: <https://www.youtube.com/playlist?list=PLAqhIrjkxbuWI23v9cThsA9GvCAUhRvKZ>
+
+[paper-dqn]: <https://arxiv.org/abs/1312.5602>
+[paper-gan]: <https://arxiv.org/abs/1406.2661>
+[paper-resnet]: <https://arxiv.org/abs/1512.03385>
+[paper-transformer]: <https://arxiv.org/abs/1706.03762>
+[paper-bert]: <https://arxiv.org/abs/1810.04805>
+[paper-vit]: <https://arxiv.org/abs/2010.11929>
+[paper-ddpm]: <https://arxiv.org/abs/2006.11239>
 
 [deepmind-external-resource]: <https://storage.googleapis.com/deepmind-media/research/New_AtHomeWithAI%20resources.pdf>
 [ens-external-resource]: <https://challengedata.ens.fr/>
