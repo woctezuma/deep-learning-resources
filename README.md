@@ -1,12 +1,45 @@
 # Deep Learning Resources
 
-1.   [Books](https://github.com/woctezuma/deep-learning-resources#books)
-2.   [Courses](https://github.com/woctezuma/deep-learning-resources#courses)
-3.   [Videos](https://github.com/woctezuma/deep-learning-resources#videos)
-4.   [Papers](https://github.com/woctezuma/deep-learning-resources#papers)
-5.   [External resources](https://github.com/woctezuma/deep-learning-resources#external-resources)
-6.   [Blogs](https://github.com/woctezuma/deep-learning-resources#blogs)
-7.   [Appendix: Python](https://github.com/woctezuma/deep-learning-resources#python)
+1.   [Start here](https://github.com/woctezuma/deep-learning-resources#start-here)
+2.   [Books](https://github.com/woctezuma/deep-learning-resources#books)
+3.   [Courses](https://github.com/woctezuma/deep-learning-resources#courses)
+4.   [Videos](https://github.com/woctezuma/deep-learning-resources#videos)
+5.   [Papers](https://github.com/woctezuma/deep-learning-resources#papers)
+6.   [External resources](https://github.com/woctezuma/deep-learning-resources#external-resources)
+7.   [Blogs](https://github.com/woctezuma/deep-learning-resources#blogs)
+8.   [Appendix: Python](https://github.com/woctezuma/deep-learning-resources#python)
+
+## Start here
+
+Choose a path based on your goal. Tags show **level · topic · format · year** when applicable; the sections below contain the full catalog.
+
+### Beginner: Python to deep learning
+
+1.   [Henry Schreiner's *Level Up Your Python*][python-level-up] — **Beginner · Python · Course**
+2.   [Google: Machine Learning Crash Course][google-crash-course] — **Beginner · ML foundations · Course**
+3.   [Deep Learning with PyTorch: A 60 Minute Blitz][pytorch-introductory-course] — **Beginner · PyTorch · Tutorial**
+4.   [Simon J. D. Prince. *Understanding Deep Learning*][udl-book] — **Intermediate · Deep learning foundations · Book · 2023**
+
+### Practitioner: build and ship models
+
+1.   [Stevens, Antiga, and Viehmann. *Deep Learning with PyTorch*][pytorch-book] — **Intermediate · PyTorch · Book · 2020**
+2.   [CS231n: Convolutional Neural Networks for Visual Recognition][cs231n-course] — **Intermediate · Computer vision · Course**
+3.   [CS224n: Natural Language Processing with Deep Learning][cs224n-course] — **Advanced · NLP · Course**
+4.   [UC Berkeley: Full-Stack Deep Learning][fullstackdeeplearning] — **Intermediate · MLOps · Course**
+
+### Theory: mathematical foundations
+
+1.   [Kevin Patrick Murphy. *Probabilistic Machine Learning: An Introduction*][pml-book1-html] — **Intermediate · Probabilistic ML · Book · 2021**
+2.   [François Fleuret. *The Little Book of Deep Learning*][fleuret-book-html] — **Intermediate · Deep learning foundations · Book · 2023**
+3.   [Francis Bach. *Learning Theory from First Principles*][bach-book-html] — **Advanced · Learning theory · Book · 2024**
+4.   [Daniel A. Roberts, Sho Yaida, and Boris Hanin. *The Principles of Deep Learning Theory*][pdlt-book-html] — **Advanced · Deep learning theory · Book · 2022**
+
+### Generative AI: transformers, LLMs, and diffusion
+
+1.   [Vaswani et al. *Attention Is All You Need*][paper-transformer] — **Intermediate · Transformers · Paper · 2017**
+2.   [Hugging Face: LLM Course][hf-llm-course] — **Intermediate · LLMs · Course**
+3.   [Ho, Jain, and Abbeel. *Denoising Diffusion Probabilistic Models*][paper-ddpm] — **Advanced · Diffusion models · Paper · 2020**
+4.   [Tianhua Chen. *The Little Book of Generative AI Foundations*][tianhua-chen-html] — **Advanced · Generative AI · Book · 2026**
 
 ## Books
 
@@ -18,11 +51,10 @@
 
 >   Deep Learning provides an authoritative, accessible, and up-to-date treatment of the subject, covering all the key topics along with recent advances and cutting-edge concepts. From machine learning basics to advanced models, each concept is presented in lay terms and then detailed precisely in mathematical form and illustrated visually. 
 
--   [[PDF][pdlt-book-pdf]] [Dan Roberts & Sho Yaida. The Principles of Deep Learning Theory. 2021][pdlt-book-html]
+-   [[PDF][pdlt-book-pdf]] [Daniel A. Roberts, Sho Yaida, and Boris Hanin. The Principles of Deep Learning Theory. 2022][pdlt-book-html]
 
->   "The Principles of Deep Learning Theory: An Effective Theory Approach to Understanding Neural Networks" is a collaboration between Sho Yaida of Facebook AI Research, Dan Roberts of MIT and Salesforce, and Boris Hanin at Princeton.
-At a fundamental level, the book provides a theoretical framework for understanding DNNs from first principles.
-This book will be published by Cambridge University Press in early 2022 and the manuscript is now publicly available. 
+>   This Cambridge University Press textbook develops an effective-theory approach to understanding deep neural networks, borrowing tools from theoretical physics.
+The print edition was published in May 2022, and a free draft is publicly available.
 
 -   [[PDF][bach-book-pdf]] [Francis Bach. Learning Theory from First Principles. 2024][bach-book-html]
 
@@ -138,7 +170,8 @@ Hosted by France Université Numérique (FUN).
 
 -   [CS224n: Natural Language Processing with Deep Learning][cs224n-course]
 
->  Natural language processing (NLP) is one of the most important technologies of the information age, and a crucial part of artificial intelligence. Applications of NLP are everywhere because people communicate almost everything in language: web search, advertising, emails, customer service, language translation, medical reports, etc. In recent years, Deep Learning approaches have obtained very high performance across many different NLP tasks, using single end-to-end neural models that do not require traditional, task-specific feature engineering. In this course, students will gain a thorough introduction to cutting-edge research in Deep Learning for NLP. Through lectures, assignments and a final project, students will learn the necessary skills to design, implement, and understand their own neural network models. This year, CS224n will be taught for the first time using PyTorch rather than TensorFlow (as in previous years). 
+>  Stanford's course introduces cutting-edge neural networks for NLP through lectures, assignments, and a final project.
+Assignments use PyTorch, and the slides and assignments are updated each year.
 
 -   [CS228: Probabilistic Graphical Models][cs228-course]
 
@@ -158,7 +191,7 @@ Hosted by France Université Numérique (FUN).
 
 > Videos about deep learning. Please visit https://www.dataflowr.com/ for more material. 
 
--   [CS231n: Convolutional Neural Networks for Visual Recognition. Stanford University School of Engineering, 2017][cs231n-video]
+-   [CS231n: Convolutional Neural Networks for Visual Recognition. Stanford University School of Engineering, 2017 archive][cs231n-video]
 
 > Computer Vision has become ubiquitous in our society, with applications in search, image understanding, apps, mapping, medicine, drones, and self-driving cars. Core to many of these applications are visual recognition tasks such as image classification, localization and detection. Recent developments in neural network (aka “deep learning”) approaches have greatly advanced the performance of these state-of-the-art visual recognition systems. This lecture collection is a deep dive into details of the deep learning architectures with a focus on learning end-to-end models for these tasks, particularly image classification. From this lecture collection, students will learn to implement, train and debug their own neural networks and gain a detailed understanding of cutting-edge research in computer vision. 
 Instructors: 
@@ -166,7 +199,7 @@ Fei-Fei Li: http://vision.stanford.edu/feifeili/
 Justin Johnson: https://eecs.engin.umich.edu/people/johnson-justin/ 
 Serena Yeung: http://ai.stanford.edu/~syyeung/
 
--   [MIT 6.S191: Introduction to Deep Learning. MIT, 2020][s191-video]
+-   [MIT 6.S191: Introduction to Deep Learning. MIT, 2020 archive][s191-video]
 
 >  MIT's introductory course on deep learning methods with applications to computer vision, natural language processing, biology, and more! Students will gain foundational knowledge of deep learning algorithms and get practical experience in building neural networks in TensorFlow.
 
@@ -229,11 +262,11 @@ The reinforcement learning stream will cover Markov decision processes, planning
 
 - [DeepMind's AtHomeWithAI: Curated Resource List][deepmind-external-resource]
 
-> A list of educational resources curated by DeepMind Scientists and Engineers for students interested in learning more about artifical intelligence, machine learning and other related topics.
+> A list of educational resources curated by DeepMind Scientists and Engineers for students interested in learning more about artificial intelligence, machine learning and other related topics.
 
 -   [[WEB][ens-external-resource]] [Stéphane Mallat's "Challenge de données"][cdf-external-resource]
 
-> We organize challenges of data sciences from data provided by public services, companies and laboratorie. This website is managed by the Data team of the École Normale Supérieure of Paris in partnership with the Collège de France. It is supported by the CFM chair and the PRAIRIE Institute. 
+> We organize challenges of data sciences from data provided by public services, companies and laboratories. This website is managed by the Data team of the École Normale Supérieure of Paris in partnership with the Collège de France. It is supported by the CFM chair and the PRAIRIE Institute.
 
 ## Blogs
 
@@ -245,13 +278,13 @@ The reinforcement learning stream will cover Markov decision processes, planning
 
 > Francis Bach is a researcher at INRIA in the Computer Science department of Ecole Normale Supérieure, in Paris, France. He has been working on machine learning since 2000, with a focus on algorithmic and theoretical contributions, in particular in optimization.
 
--   [Facebook][facebook-blog]
+-   [AI at Meta Blog][meta-ai-blog]
 
-> Facebook is an American multinational technology conglomerate based in Menlo Park, California.
+> Research, open-source projects, and AI news from Meta, filterable by topics such as computer vision, natural language processing, and speech.
 
--   [OpenAI][openai-blog]
+-   [OpenAI News][openai-news]
 
-> OpenAI is an AI research and deployment company based in San Francisco, California.
+> Research, engineering, product, and company announcements from OpenAI.
 
 -   [Gwern][gwern-blog]
 
@@ -272,7 +305,7 @@ The reinforcement learning stream will cover Markov decision processes, planning
 [ssl-book]: <https://arxiv.org/abs/2304.12210>
 [ssl-book-pdf]: <https://arxiv.org/pdf/2304.12210.pdf>
 [pdlt-book-pdf]: <https://deeplearningtheory.com/PDLT.pdf>
-[pdlt-book-html]: <https://ai.facebook.com/blog/advancing-ai-theory-with-a-first-principles-understanding-of-deep-neural-networks/>
+[pdlt-book-html]: <https://deeplearningtheory.com/>
 [bach-book-pdf]: <https://www.di.ens.fr/~fbach/ltfp_book.pdf>
 [bach-book-html]: <https://francisbach.com/my-book-is-out/>
 [fleuret-book-pdf]: <https://fleuret.org/public/lbdl.pdf>
@@ -316,7 +349,7 @@ The reinforcement learning stream will cover Markov decision processes, planning
 [info8010-course]: <https://github.com/glouppe/info8010-deep-learning>
 [info8006-course]: <https://github.com/glouppe/info8006-introduction-to-ai>
 [s191-course]: <http://introtodeeplearning.com/>
-[cs224n-course]: <http://web.stanford.edu/class/cs224n/>
+[cs224n-course]: <https://web.stanford.edu/class/cs224n/>
 [cs228-course]: <https://ermongroup.github.io/cs228-notes/>
 [peyre-course]: <http://www.numerical-tours.com/python/>
 [hf-llm-course]: <https://huggingface.co/learn/llm-course>
@@ -345,9 +378,9 @@ The reinforcement learning stream will cover Markov decision processes, planning
 [ens-external-resource]: <https://challengedata.ens.fr/>
 [cdf-external-resource]: <https://www.college-de-france.fr/site/stephane-mallat/Challenge-de-donnees.htm>
 
-[facebook-blog]: <https://ai.facebook.com/blog/>
+[meta-ai-blog]: <https://ai.meta.com/blog/>
 [distill-blog]: <https://distill.pub/>
-[openai-blog]: <https://openai.com/blog/>
+[openai-news]: <https://openai.com/news/>
 [gwern-blog]: <https://www.gwern.net/tags/NN>
 [bach-blog]: <https://francisbach.com/>
 
